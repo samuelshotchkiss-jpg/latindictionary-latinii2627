@@ -1,16 +1,16 @@
 Latin Word,English Definition(s),Frequency,Part of Speech,Sense Heading,Senses,Core Sense
 "ā, ab, abs","{(with the {{ablative}})} from, away from; {(naming who does it, with a passive verb)} by",21,Preposition,,"{(with the {{ablative}})} from, away from ‖ {(naming who does it, with a passive verb)} by",1
-"abdūcō, abdūcere, abdūxī, abductum","to lead away, carry off",0,,,"to lead away, carry off",1
-"abductiō, abductiōnis, {f.}","carrying off, kidnapping",0,,,"carrying off, kidnapping",1
+"abdūcō, abdūcere, abdūxī, abductum","to lead away, carry off",0,Verb,,"to lead away, carry off",1
+"abductiō, abductiōnis, {f.}","carrying off, kidnapping",0,Noun,,"carrying off, kidnapping",1
 "abeō, abīre, abiī, abitum",to go away,553,Verb,,to go away,1
 "absum, abesse, āfuī",to be absent,445,Verb,,to be absent,1
 "absurdus, absurda, absurdum",absurd,0,Adjective,,absurd,1
 ad,"to, towards",14,Preposition,,"to, towards",1
 "adiuvō, adiuvāre, adiūvī, adiūtum",to help,0,Verb,,to help,1
 "adveniō, advenīre, advēnī, adventum",to arrive,987,Verb,,to arrive,1
-"adulēscēns, adulēscentis, {m./f.}",young person,0,,,young person,1
+"adulēscēns, adulēscentis, {m./f.}",young person,0,Noun,,young person,1
 "aeger, aegra, aegrum",sick,810,Adjective,,sick,1
-"aequābilis, aequābile","steady, uniform",0,,,"steady, uniform",1
+"aequābilis, aequābile","steady, uniform",0,Adjective,,"steady, uniform",1
 "āēr, āeris, {m.}",air,845,Noun,,air,1
 "āerius, āeria, āerium","of the air, airy",0,Adjective,,"of the air, airy",1
 "āeroplānum, āeroplānī, {n.}",airplane,0,Noun,,airplane,1
@@ -29,8 +29,8 @@ aliquot,"some, several",0,Adjective,,"some, several",1
 aliter,otherwise,782,Adverb,,otherwise,1
 "alius, alia, aliud",other,37,Adjective,,other,1
 "alter, altera, alterum",the other (of two); a second,148,Adjective,,the other (of two) ‖ a second,1
-"Amalthēa, Amalthēae, {f.}","Amalthea, the nymph who nursed Jupiter",0,,,"Amalthea, the nymph who nursed Jupiter",1
-"ambitiōsus, ambitiōsa, ambitiōsum",ambitious,0,,,ambitious,1
+"Amalthēa, Amalthēae, {f.}","Amalthea, the nymph who nursed Jupiter",0,Noun,,"Amalthea, the nymph who nursed Jupiter",1
+"ambitiōsus, ambitiōsa, ambitiōsum",ambitious,0,Adjective,,ambitious,1
 "amīcus, amīca, amīcum",friend,198,"Noun, Adjective",,friend,1
 "amō, amāre, amāvī, amātum",to love,219,Verb,,to love,1
 "amoenus, amoena, amoenum","pleasant, lovely",0,Adjective,,"pleasant, lovely",1
@@ -54,17 +54,17 @@ apud,"at the house of, at, in",205,Preposition,,"at the house of, at, in",1
 "arbor, arboris, {f.}",tree,468,Noun,,tree,1
 "arcus, arcūs, {m.}",bow,0,Noun,,bow,1
 "ārdeō, ārdēre, ārsī, ārsum",to burn,618,Verb,,to burn,1
-"Arēs, {m.}",Ares {the Greek name of Mars},0,,,Ares {the Greek name of Mars},1
-"Argonautae, Argonautārum, {m.}","the Argonauts, Jason's crew",0,,,"the Argonauts, Jason's crew",1
+"Arēs, {m.}",Ares {the Greek name of Mars},0,Noun,,Ares {the Greek name of Mars},1
+"Argonautae, Argonautārum, {m.}","the Argonauts, Jason's crew",0,Noun,,"the Argonauts, Jason's crew",1
 "ariēs, arietis, {m.}",ram; Aries (the sign),0,Noun,,ram; Aries (the sign),1
-"Aristotelēs, Aristotelis, {m.}",Aristotle,0,,,Aristotle,1
-"Artemis, Artemidis, {f.}",Artemis {the Greek name of Diana},0,,,Artemis {the Greek name of Diana},1
+"Aristotelēs, Aristotelis, {m.}",Aristotle,0,Noun,,Aristotle,1
+"Artemis, Artemidis, {f.}",Artemis {the Greek name of Diana},0,Noun,,Artemis {the Greek name of Diana},1
 "ascendō, ascendere, ascendī, ascēnsum","to climb, go up",990,Verb,,"to climb, go up",1
 "astrologia, astrologiae, {f.}",astrology,0,Noun,,astrology,1
 atque,and also,35,Conjunction,,and also,1
 "audāx, {(gen.)} audācis",bold,876,Adjective,,bold,1
 "audiō, audīre, audīvī, audītum",to hear,165,Verb,,to hear,1
-"Augustus, Augusta, Augustum",of August {ece: 'Augustan'},0,,,of August {ece: 'Augustan'},1
+"Augustus, Augusta, Augustum",of August {ece: 'Augustan'},0,Adjective,,of August {ece: 'Augustan'},1
 "avis, avis, {f.}",bird,855,Noun,,bird,1
 "aureus, aurea, aureum",golden,691,Adjective,,golden,1
 aut,"or {(one or the other, not both)}; either... or {(when repeated, *aut... aut*)}",24,Conjunction,,"or {(one or the other, not both)} ‖ either... or {(when repeated, *aut... aut*)}",1
@@ -87,13 +87,13 @@ bene,well,235,Adverb,,well,1
 "calor, calōris, {m.}",heat,0,Noun,,heat,1
 "cancer, cancrī, {m.}",crab; Cancer (the sign),0,Noun,,crab; Cancer (the sign),1
 "cantō, cantāre, cantāvī, cantātum",to sing,0,Verb,,to sing,1
-"caper, caprī, {m.}",goat,0,,,goat,1
+"caper, caprī, {m.}",goat,0,Noun,,goat,1
 "capiō, capere, cēpī, captum",to take,131,Verb,,to take,1
 "capricornus, capricornī, {m.}",Capricorn (the sign),0,Noun,,Capricorn (the sign),1
 "caput, capitis, {n.}",head,124,Noun,,head,1
-"Castor, Castoris, {m.}","Castor, the mortal twin",0,,,"Castor, the mortal twin",1
-"cauda, caudae, {f.}",tail,0,,,tail,1
-"caverna, cavernae, {f.}",cave,0,,,cave,1
+"Castor, Castoris, {m.}","Castor, the mortal twin",0,Noun,,"Castor, the mortal twin",1
+"cauda, caudae, {f.}",tail,0,Noun,,tail,1
+"caverna, cavernae, {f.}",cave,0,Noun,,cave,1
 "causa, causae, {f.}",cause,107,Noun,,cause,1
 "cautiō, cautiōnis, {f.}","caution, care",0,Noun,,"caution, care",1
 "cautus, cauta, cautum","careful, cautious",0,Adjective,,"careful, cautious",1
@@ -101,11 +101,11 @@ bene,well,235,Adverb,,well,1
 "celebrō, celebrāre, celebrāvī, celebrātum",(crowd together and) celebrate,893,Verb,,(crowd together and) celebrate,1
 "celer, celeris, celere","fast, swift",745,Adjective,,"fast, swift",1
 celeriter,quickly,967,Adverb,,quickly,1
-"Centaurus, Centaurī, {m.}","centaur {half man, half horse}",0,,,"centaur {half man, half horse}",1
+"Centaurus, Centaurī, {m.}","centaur {half man, half horse}",0,Noun,,"centaur {half man, half horse}",1
 centum,a hundred,730,Numeral,,a hundred,1
 "cēra, cērae, {f.}",wax,0,Noun,,wax,1
 "certus, certa, certum","certain, sure; {(adverb, *certē*)} certainly",285,Adjective,,"certain, sure ‖ {(adverb, *certē*)} certainly",1
-"Chīrōn, Chīrōnis, {m.}","Chiron, wise king of the Centaurs",0,,,"Chiron, wise king of the Centaurs",1
+"Chīrōn, Chīrōnis, {m.}","Chiron, wise king of the Centaurs",0,Noun,,"Chiron, wise king of the Centaurs",1
 "cibus, cibī, {m.}",food,863,Noun,,food,1
 "cinis, cineris, {m.}",ashes,779,Noun,,ashes,1
 "circuitus, circuitūs, {m.}","a going around, circuit",0,Noun,,"a going around, circuit",1
@@ -123,10 +123,10 @@ circum,around,0,Adverb,,around,1
 "commūnicō, commūnicāre, commūnicāvī, commūnicātum","to share, communicate",0,Verb,,"to share, communicate",1
 "conclāve, conclāvis, {n.}",room,0,Noun,,room,1
 "conclūdō, conclūdere, conclūsī, conclūsum","to shut in; to conclude, infer",0,Verb,,"to shut in; to conclude, infer",1
-"cōnfīdēns, {(gen.)} cōnfīdentis","confident, bold",0,,,"confident, bold",1
+"cōnfīdēns, {(gen.)} cōnfīdentis","confident, bold",0,Adjective,,"confident, bold",1
 "cōnfodiō, cōnfodere, cōnfōdī, cōnfossum","to stab, run through",0,Verb,,"to stab, run through",1
 "cōnfūsus, cōnfūsa, cōnfūsum",confused,0,Adjective,,confused,1
-"cōnsentiō, cōnsentīre, cōnsēnsī, cōnsēnsum",to agree,0,,,to agree,1
+"cōnsentiō, cōnsentīre, cōnsēnsī, cōnsēnsum",to agree,0,Verb,,to agree,1
 "cōnsilium, cōnsiliī, {n.}",plan,217,Noun,,plan,1
 "cōnsobrīna, cōnsobrīnae, {f.}",cousin,0,Noun,,cousin,1
 "cōnstellātiō, cōnstellātiōnis, {f.}",constellation,0,Noun,,constellation,1
@@ -137,10 +137,10 @@ circum,around,0,Adverb,,around,1
 "contentus, contenta, contentum","content, satisfied",0,Adjective,,"content, satisfied",1
 "contrōversia, contrōversiae, {f.}","dispute, disagreement",0,Noun,,"dispute, disagreement",1
 "convīvium, convīviī, {n.}",party,921,Noun,,party,1
-"Copernicus, Copernicī, {m.}",Nicolaus Copernicus (1473-1543),0,,,Nicolaus Copernicus (1473-1543),1
+"Copernicus, Copernicī, {m.}",Nicolaus Copernicus (1473-1543),0,Noun,,Nicolaus Copernicus (1473-1543),1
 "cōpia, cōpiae, {f.}",abundance,331,Noun,,abundance,1
 "cornū, cornūs, {n.}",horn,591,Noun,,horn,1
-"Cornūcopia, Cornūcopiae, {f.}",horn of plenty,0,,,horn of plenty,1
+"Cornūcopia, Cornūcopiae, {f.}",horn of plenty,0,Noun,,horn of plenty,1
 "corpus, corporis, {n.}",body,75,Noun,,body,1
 "Corvīna, Corvīnae, {f.}",Corvina,0,Noun,,Corvina,1
 "crēscō, crēscere, crēvī, crētum",to grow,609,Verb,,to grow,1
@@ -148,18 +148,18 @@ circum,around,0,Adverb,,around,1
 "crūstulum, crūstulī, {n.}",cookie,0,Noun,,cookie,1
 cum,with,10,Preposition,,with,1
 cum (quum),when,10,Conjunction,,when,1
-"Cupīdō, Cupīdinis, {m.}","Cupid, son of Venus",906,,,"Cupid, son of Venus",1
+"Cupīdō, Cupīdinis, {m.}","Cupid, son of Venus",906,Noun,,"Cupid, son of Venus",1
 cūr,why,404,Adverb,,why,1
 "cūriōsus, cūriōsa, cūriōsum",curious,0,Adjective,,curious,1
 "currō, currere, cucurrī, cursum",to run,562,Verb,,to run,1
 dē,"down from; about, concerning; because of {(*quā dē causā* — ""for this reason"")}",46,Preposition,,"down from ‖ about, concerning ‖ because of {(*quā dē causā* — ""for this reason"")}",1
 "dea, deae, {f.}",goddess,42,Noun,,goddess,1
-"dēbilitō, dēbilitāre, dēbilitāvī, dēbilitātum",to weaken,0,,,to weaken,1
-"December, Decembris, Decembre",of December,0,,,of December,1
-"decimus, decima, decimum",tenth,0,,,tenth,1
+"dēbilitō, dēbilitāre, dēbilitāvī, dēbilitātum",to weaken,0,Verb,,to weaken,1
+"December, Decembris, Decembre",of December,0,Adjective,,of December,1
+"decimus, decima, decimum",tenth,0,Adjective,,tenth,1
 deinde,"then, next",150,Adverb,,"then, next",1
 "dēliciōsus, dēliciōsa, dēliciōsum",delicious,0,Adjective,,delicious,1
-"dēscendō, dēscendere, dēscendī, dēscēnsum",to go down,802,,,to go down,1
+"dēscendō, dēscendere, dēscendī, dēscēnsum",to go down,802,Verb,,to go down,1
 "dēscrībō, dēscrībere, dēscrīpsī, dēscrīptum",to describe,0,Verb,,to describe,1
 "dēsiliō, dēsilīre, dēsiluī, dēsultum",to jump down,0,Verb,,to jump down,1
 "dēstruō, dēstruere, dēstrūxī, dēstrūctum","to tear down, destroy",0,Verb,,"to tear down, destroy",1
@@ -174,7 +174,7 @@ deinde,"then, next",150,Adverb,,"then, next",1
 "discō, discere, didicī",to learn,465,Verb,,to learn,1
 "dīves, {(gen.)} dīvitis","rich, wealthy",564,Adjective,,"rich, wealthy",1
 "dīvidō, dīvidere, dīvīsī, dīvīsum",to divide,628,Verb,,to divide,1
-"dīvīnus, dīvīna, dīvīnum","divine, godlike",0,,,"divine, godlike",1
+"dīvīnus, dīvīna, dīvīnum","divine, godlike",0,Adjective,,"divine, godlike",1
 "dō, dare, dedī, datum",to give,28,Verb,,to give,1
 "doleō, dolēre, doluī, dolitum","to hurt, to be in pain",785,Verb,,"to hurt, to be in pain",1
 "dominus, dominī, {m.}","master of the house, enslaver of other human beings",241,Noun,,"master of the house, enslaver of other human beings",1
@@ -183,7 +183,7 @@ deinde,"then, next",150,Adverb,,"then, next",1
 "dulcis, dulce",sweet,383,Adjective,,sweet,1
 "duo, duae, duo",two,221,Adjective,,two,1
 duodecim,twelve,0,Numeral,,twelve,1
-"duodecimus, duodecima, duodecimum",twelfth,0,,,twelfth,1
+"duodecimus, duodecima, duodecimum",twelfth,0,Adjective,,twelfth,1
 duodēvīgintī,eighteen,0,Numeral,,eighteen,1
 "dux, ducis, {m./f.}",leader,239,Noun,,leader,1
 "ē, ex",out of,26,Preposition,,out of,1
@@ -197,19 +197,19 @@ ecce,behold,643,Interjection,,behold,1
 "emō, emere, ēmī, ēmptum",to buy,0,Verb,,to buy,1
 enim,"you see, and here's why",57,Conjunction,,"you see, and here's why",1
 "eō, īre, īvī / iī, itum",to go,97,Verb,,to go,1
-"equitō, equitāre, equitāvī, equitātum",to ride (a horse),0,,,to ride (a horse),1
+"equitō, equitāre, equitāvī, equitātum",to ride (a horse),0,Verb,,to ride (a horse),1
 "equus, equī, {m.}",horse,248,Noun,,horse,1
 ergō,therefore,134,Conjunction,,therefore,1
-"Erōs, Erōtis, {m.}",Eros {the Greek name of Cupid},0,,,Eros {the Greek name of Cupid},1
+"Erōs, Erōtis, {m.}",Eros {the Greek name of Cupid},0,Noun,,Eros {the Greek name of Cupid},1
 "essentia, essentiae, {f.}","essence {*quīnta essentia* — ""the fifth element""}",0,Noun,,"essence {*quīnta essentia* — ""the fifth element""}",1
 et,and,1,Conjunction,,and,1
 etiam,"also, even",67,"Adverb, Conjunction",,"also, even",1
-"Eurystheus, Eurystheī, {m.}","Eurystheus, a Greek king",0,,,"Eurystheus, a Greek king",1
+"Eurystheus, Eurystheī, {m.}","Eurystheus, a Greek king",0,Noun,,"Eurystheus, a Greek king",1
 "explōrō, explōrāre, explōrāvī, explōrātum",to investigate,0,Verb,,to investigate,1
 "exsilium, exsiliī, {n.}",exile,794,Noun,,exile,1
 "exspectō, exspectāre, exspectāvī, exspectātum","to await, to expect",442,Verb,,"to await, to expect",1
 "extendō, extendere, extendī, extēnsum",to stretch out,0,Verb,,to stretch out,1
-extrā,outside (of),0,,,outside (of),1
+extrā,outside (of),0,"Adverb, Preposition",,outside (of),1
 "extraōrdinārius, extraōrdināria, extraōrdinārium",extraordinary,0,Adjective,,extraordinary,1
 "faba, fabae, {f.}",bean,0,Noun,,bean,1
 "fābula, fābulae, {f.}",story,966,Noun,,story,1
@@ -217,10 +217,10 @@ extrā,outside (of),0,,,outside (of),1
 "faciō, facere, fēcī, factum",to make; to do,32,Verb,,to make; to do,1
 "falsus, falsa, falsum",false,633,Adjective,,false,1
 "familia, familiae, {f.}",family,943,Noun,,family,1
-"Februārius, Februāria, Februārium",of February,0,,,of February,1
+"Februārius, Februāria, Februārium",of February,0,Adjective,,of February,1
 "fēlēs, fēlis, {f.}",cat,0,Noun,,cat,1
 "fēmina, fēminae, {f.}",woman,501,Noun,,woman,1
-"fēminīnus, fēminīna, fēminīnum",female,0,,,female,1
+"fēminīnus, fēminīna, fēminīnum",female,0,Adjective,,female,1
 ferē,"(1) about, almost, (2) generally, usually",907,Adverb,,"(1) about, almost, (2) generally, usually",1
 "ferō, ferre, tulī, lātum",to carry,45,Verb,,to carry,1
 "fidēlis, fidēle","faithful, loyal",979,Adjective,,"faithful, loyal",1
@@ -238,18 +238,18 @@ ferē,"(1) about, almost, (2) generally, usually",907,Adverb,,"(1) about, almost
 "frīgidus, frīgida, frīgidum",cold,0,Adjective,,cold,1
 "fugiō, fugere, fūgī, fugitum",to flee,177,Verb,,to flee,1
 "fūmus, fūmī, {m.}",smoke,0,Noun,,smoke,1
-"fustis, fustis, {m.}","club, stick",0,,,"club, stick",1
+"fustis, fustis, {m.}","club, stick",0,Noun,,"club, stick",1
 "futūrus, futūra, futūrum",about to be,0,Adjective,,about to be,1
-"Gāia, Gāiae, {f.}","Gaia, Mother Earth",0,,,"Gaia, Mother Earth",1
+"Gāia, Gāiae, {f.}","Gaia, Mother Earth",0,Noun,,"Gaia, Mother Earth",1
 "galea, galeae, {f.}",helmet,0,Noun,,helmet,1
-"Galilaeus, Galilaeī, {m.}",Galileo Galilei (1564-1642),0,,,Galileo Galilei (1564-1642),1
+"Galilaeus, Galilaeī, {m.}",Galileo Galilei (1564-1642),0,Noun,,Galileo Galilei (1564-1642),1
 "gaudeō, gaudēre, gāvīsus sum",to rejoice,407,Verb,,to rejoice,1
 "geminus, gemina, geminum","twin {*Geminī* — ""Gemini, the Twins""}",0,Adjective,,"twin {*Geminī* — ""Gemini, the Twins""}",1
 "gerō, gerere, gessī, gestum","to carry; to wear {(of armour, *galeās*)}",237,Verb,,"to carry ‖ to wear {(of armour, *galeās*)}",1
-"Gigās, Gigantis, {m.}","Giant {*Gigantēs* — the Giants, sons of Earth}",0,,,"Giant {*Gigantēs* — the Giants, sons of Earth}",1
+"Gigās, Gigantis, {m.}","Giant {*Gigantēs* — the Giants, sons of Earth}",0,Noun,,"Giant {*Gigantēs* — the Giants, sons of Earth}",1
 "glaciēs, glaciēī, {f.}",ice,0,Noun,,ice,1
 "gladius, gladiī, {m.}",sword,862,Noun,,sword,1
-"Graecia, Graeciae, {f.}",Greece,0,,,Greece,1
+"Graecia, Graeciae, {f.}",Greece,0,Noun,,Greece,1
 "Graecus, Graeca, Graecum",Greek,0,Adjective,,Greek,1
 "grātia, grātiae, {f.}","favor, gratitude; thanks",380,Noun,,"favor, gratitude ‖ thanks",1
 "gravis, grave",heavy,140,Adjective,,heavy,1
@@ -257,32 +257,32 @@ ferē,"(1) about, almost, (2) generally, usually",907,Adverb,,"(1) about, almost
 "gubernō, gubernāre, gubernāvī, gubernātum","to steer, drive",0,Verb,,"to steer, drive",1
 "habeō, habēre, habuī, habitum",to have,39,Verb,,to have,1
 "habitō, habitāre, habitāvī, habitātum",to live,0,Verb,,to live,1
-"Hēra, Hērae, {f.}",Hera {the Greek name of Juno},0,,,Hera {the Greek name of Juno},1
-"Herculēs, Herculis, {m.}",Hercules,0,,,Hercules,1
-"Hermēs, Hermae, {m.}",Hermes {the Greek name of Mercury},0,,,Hermes {the Greek name of Mercury},1
+"Hēra, Hērae, {f.}",Hera {the Greek name of Juno},0,Noun,,Hera {the Greek name of Juno},1
+"Herculēs, Herculis, {m.}",Hercules,0,Noun,,Hercules,1
+"Hermēs, Hermae, {m.}",Hermes {the Greek name of Mercury},0,Noun,,Hermes {the Greek name of Mercury},1
 "hērōs, hērōis, {m.}",hero,0,Noun,,hero,1
 "hic, haec, hoc","this; he, she, it",7,"Adjective, Pronoun",,"this ‖ he, she, it",1
 hīc,here,0,Adverb,,here,1
 "hiems, hiemis, {f.}",winter,803,Noun,,winter,1
 hinc,"from here; from this, hence",0,Adverb,,"from here ‖ from this, hence",1
-"hippodamus, hippodamī, {m.}",horse-tamer,0,,,horse-tamer,1
+"hippodamus, hippodamī, {m.}",horse-tamer,0,Noun,,horse-tamer,1
 "hodiernus, hodierna, hodiernum","today's, modern",0,Adjective,,"today's, modern",1
 "homō, hominis, {m.}",person,88,Noun,,person,1
 "honor, honōris, {m.}",honor,290,Noun,,honor,1
-"honōrō, honōrāre, honōrāvī, honōrātum",to honor,0,,,to honor,1
+"honōrō, honōrāre, honōrāvī, honōrātum",to honor,0,Verb,,to honor,1
 "hōra, hōrae, {f.}",hour,664,Noun,,hour,1
-"horizontālis, horizontāle","horizontal, level",0,,,"horizontal, level",1
+"horizontālis, horizontāle","horizontal, level",0,Adjective,,"horizontal, level",1
 "horribilis, horribile","horrible, terrifying",0,Adjective,,"horrible, terrifying",1
 "horrificus, horrifica, horrificum","terrifying, dreadful",0,Adjective,,"terrifying, dreadful",1
 "horror, horrōris, {m.}","horror, dread",0,Noun,,"horror, dread",1
 "hospes, hospitis, {m./f.}","guest, host",873,Noun,,"guest, host",1
 "hūmānus, hūmāna, hūmānum",human,355,Adjective,,human,1
-"Hȳdra, Hȳdrae, {f.}","the Hydra, a many-headed water-snake",0,,,"the Hydra, a many-headed water-snake",1
+"Hȳdra, Hȳdrae, {f.}","the Hydra, a many-headed water-snake",0,Noun,,"the Hydra, a many-headed water-snake",1
 iam,"now, already",34,Adverb,,"now, already",1
-"Iānuārius, Iānuāria, Iānuārium",of January,0,,,of January,1
-"Iāsōn, Iāsonis, {m.}","Jason, leader of the Argonauts",0,,,"Jason, leader of the Argonauts",1
+"Iānuārius, Iānuāria, Iānuārium",of January,0,Adjective,,of January,1
+"Iāsōn, Iāsonis, {m.}","Jason, leader of the Argonauts",0,Noun,,"Jason, leader of the Argonauts",1
 ibi,there,619,Adverb,,there,1
-"idealisticus, idealistica, idealisticum",idealistic,0,,,idealistic,1
+"idealisticus, idealistica, idealisticum",idealistic,0,Adjective,,idealistic,1
 "igniārius, igniāria, igniārium","of fire, fiery",0,Adjective,,"of fire, fiery",1
 "ignis, ignis, {m.}",fire,151,Noun,,fire,1
 "ignōrō, ignōrāre, ignōrāvī, ignōrātum","to take no notice of, ignore",0,Verb,,"to take no notice of, ignore",1
@@ -292,8 +292,8 @@ ibi,there,619,Adverb,,there,1
 "immortālis, immortāle",immortal,0,Adjective,,immortal,1
 "impatiēns, {(gen.)} impatientis",unable to endure; impatient,0,Adjective,,unable to endure ‖ impatient,1
 in,"{(with the {{ablative}})} in, on; {(with the {{accusative}})} into, onto, against, to",5,Preposition,,"{(with the {{ablative}})} in, on ‖ {(with the {{accusative}})} into, onto, against, to",1
-"īnfāns, īnfantis, {m./f.}","baby, infant",0,,,"baby, infant",1
-"īnferī, īnferōrum, {m.}","the underworld {lit. ""those below""}",0,,,"the underworld {lit. ""those below""}",1
+"īnfāns, īnfantis, {m./f.}","baby, infant",0,"Noun, Adjective",,"baby, infant",1
+"īnferī, īnferōrum, {m.}","the underworld {lit. ""those below""}",0,Noun,,"the underworld {lit. ""those below""}",1
 "īnfimus, īnfima, īnfimum",lowest,428,Adjective,,lowest,1
 "īnsānus, īnsāna, īnsānum",mad,0,Adjective,,mad,1
 "īnspectō, īnspectāre, īnspectāvī, īnspectātum","to inspect, examine",0,Verb,,"to inspect, examine",1
@@ -305,7 +305,7 @@ inter,"between, among",64,Preposition,,"between, among",1
 "intrō, intrāre, intrāvī, intrātum",to enter,766,Verb,,to enter,1
 "inveniō, invenīre, invēnī, inventum",to find,316,Verb,,to find,1
 "investīgō, investīgāre, investīgāvī, investīgātum","to investigate, track down",0,Verb,,"to investigate, track down",1
-"invidiōsus, invidiōsa, invidiōsum","envious, jealous",0,,,"envious, jealous",1
+"invidiōsus, invidiōsa, invidiōsum","envious, jealous",0,Adjective,,"envious, jealous",1
 "iocōsus, iocōsa, iocōsum","funny, joking",0,Adjective,,"funny, joking",1
 "ipse, ipsa, ipsum","himself, herself, itself",22,"Adjective, Pronoun",,"himself, herself, itself",1
 "īrātus, īrāta, īrātum",angry,809,Adjective,,angry,1
@@ -315,20 +315,20 @@ ita,so,120,Adverb,,so,1
 ita vērō,yes (indeed),120,Adverb,,yes (indeed),1
 "iter, itineris, {n.}","journey, trip",230,Noun,,"journey, trip",1
 iterum,again,758,Adverb,,again,1
-"Iūlius, Iūlia, Iūlium",of July {ece's Iūlius is the man},0,,,of July {ece's Iūlius is the man},1
-"Iūnius, Iūnia, Iūnium",of June,0,,,of June,1
-"Iūnō, Iūnōnis, {f.}","Juno, queen of the gods",0,,,"Juno, queen of the gods",1
+"Iūlius, Iūlia, Iūlium",of July {ece's Iūlius is the man},0,Adjective,,of July {ece's Iūlius is the man},1
+"Iūnius, Iūnia, Iūnium",of June,0,Adjective,,of June,1
+"Iūnō, Iūnōnis, {f.}","Juno, queen of the gods",0,Noun,,"Juno, queen of the gods",1
 "Iuppiter, Iovis, {m.}",Jupiter,0,Noun,,Jupiter,1
 "labōrō, labōrāre, labōrāvī, labōrātum",to work,900,Verb,,to work,1
 "lacus, lacūs, {m.}",lake,0,Noun,,lake,1
 "laetus, laeta, laetum",happy,262,Adjective,,happy,1
 "lampas, lampadis, {f.}",torch; lamp,0,Noun,,torch ‖ lamp,1
 "lapis, lapidis, {m.}",stone,840,Noun,,stone,1
-Latīnē,in Latin,0,,,in Latin,1
-"Lēda, Lēdae, {f.}","Leda, mother of Castor and Pollux",0,,,"Leda, mother of Castor and Pollux",1
+Latīnē,in Latin,0,Adverb,,in Latin,1
+"Lēda, Lēdae, {f.}","Leda, mother of Castor and Pollux",0,Noun,,"Leda, mother of Castor and Pollux",1
 "lentus, lenta, lentum",slow,0,Adjective,,slow,1
 "leō, leōnis, {m.}",lion; Leo (the sign),0,Noun,,lion; Leo (the sign),1
-"Lernaeus, Lernaea, Lernaeum",of Lerna {the Hydra's lake},0,,,of Lerna {the Hydra's lake},1
+"Lernaeus, Lernaea, Lernaeum",of Lerna {the Hydra's lake},0,Adjective,,of Lerna {the Hydra's lake},1
 "levis, leve",light,220,Adjective,,light,1
 "lībra, lībrae, {f.}",scales; Libra (the sign),0,Noun,,scales; Libra (the sign),1
 "līmes, līmitis, {m.}",path; boundary,0,Noun,,path ‖ boundary,1
@@ -340,7 +340,7 @@ Latīnē,in Latin,0,,,in Latin,1
 "magister, magistrī, {m.}",teacher,933,Noun,,teacher,1
 "magnus, magna, magnum",big,25,Adjective,,big,1
 "maior, maius",bigger,25,Adjective,,bigger,1
-"Māius, Māia, Māium",of May,0,,,of May,1
+"Māius, Māia, Māium",of May,0,Adjective,,of May,1
 male,badly,603,Adverb,,badly,1
 "malus, mala, malum",bad,227,Adjective,,bad,1
 "manus, manūs, {f.}",hand,48,Noun,,hand,1
@@ -348,8 +348,8 @@ male,badly,603,Adverb,,badly,1
 "marītus, marītī, {m.}",husband,654,Noun,,husband,1
 "Mārs, Mārtis, {m.}",Mars,0,Noun,,Mars,1
 "Mārtiānus, Mārtiānī, {m.}",Martianus,0,Noun,,Martianus,1
-"Mārtius, Mārtia, Mārtium",of March,0,,,of March,1
-"masculīnus, masculīna, masculīnum",male,0,,,male,1
+"Mārtius, Mārtia, Mārtium",of March,0,Adjective,,of March,1
+"masculīnus, masculīna, masculīnum",male,0,Adjective,,male,1
 "māter, mātris, {f.}",mother,127,Noun,,mother,1
 "maximus, maxima, maximum","biggest; {(adverb, *maximē*)} especially",25,Adjective,,"biggest ‖ {(adverb, *maximē*)} especially",1
 "medicīna, medicīnae, {f.}",medicine,0,Noun,,medicine,1
@@ -360,7 +360,7 @@ male,badly,603,Adverb,,badly,1
 "memoria, memoriae, {f.}",memory,627,Noun,,memory,1
 "mēnsa, mēnsae, {f.}",table,747,Noun,,table,1
 "mēnsis, mēnsis, {m.}",month,0,Noun,,month,1
-"Mercurius, Mercuriī, {m.}","Mercury, messenger of the gods",0,,,"Mercury, messenger of the gods",1
+"Mercurius, Mercuriī, {m.}","Mercury, messenger of the gods",0,Noun,,"Mercury, messenger of the gods",1
 "meus, mea, meum",my,41,Adjective,,my,1
 mīlle,a thousand,247,Numeral,,a thousand,1
 minimē,"no, not at all",143,Adverb,,"no, not at all",1
@@ -368,7 +368,7 @@ minus,less,0,Adverb,,less,1
 "mīrāculum, mīrāculī, {n.}","wonder, miracle",0,Noun,,"wonder, miracle",1
 "mittō, mittere, mīsī, missum",to send,114,Verb,,to send,1
 "modestus, modesta, modestum",modest,0,Adjective,,modest,1
-"mōmentum, mōmentī, {n.}",importance; a moment,0,,,importance; a moment,1
+"mōmentum, mōmentī, {n.}",importance; a moment,0,Noun,,importance; a moment,1
 "mōns, montis, {m.}",mountain,242,Noun,,mountain,1
 "mōnstrum, mōnstrī, {n.}",monster,0,Noun,,monster,1
 "morbus, morbī, {m.}","illness, disease",658,Noun,,"illness, disease",1
@@ -392,7 +392,7 @@ nē,"that not; that {(in clauses of fearing, *timeō nē*)}",47,Conjunction,,"th
 necesse,necessary,773,Adjective,,necessary,1
 "necō, necāre, necāvī, necātum",to kill,0,Verb,,to kill,1
 "nēmō, nēminis, {m./f.}","no one, nobody",179,Noun,,"no one, nobody",1
-"Neptūnus, Neptūnī, {m.}","Neptune, god of the sea",0,,,"Neptune, god of the sea",1
+"Neptūnus, Neptūnī, {m.}","Neptune, god of the sea",0,Noun,,"Neptune, god of the sea",1
 neque,"and... not; neither... nor... {(when repeated, *neque... neque*)}",19,Conjunction,,"and... not ‖ neither... nor... {(when repeated, *neque... neque*)}",1
 "nesciō, nescīre, nescīvī, nescītum",to not know,525,Verb,,to not know,1
 nimis,"too, too much",841,Adverb,,"too, too much",1
@@ -402,10 +402,10 @@ noctū,at night,0,Adverb,,at night,1
 "nōlō, nōlle, nōluī",to not want,458,Verb,,to not want,1
 "nōmen, nōminis, {n.}",name,135,Noun,,name,1
 nōn,"not, doesn't",6,Adverb,,"not, doesn't",1
-"nōnus, nōna, nōnum",ninth,0,,,ninth,1
+"nōnus, nōna, nōnum",ninth,0,Adjective,,ninth,1
 "nōs, nostrī / nostrum, nōbīs, nōs, nōbīs","we, us",51,Pronoun,,"we, us",1
 "noster, nostra, nostrum",our,52,Adjective,,our,1
-"November, Novembris, Novembre",of November,0,,,of November,1
+"November, Novembris, Novembre",of November,0,Adjective,,of November,1
 "novus, nova, novum",new,139,Adjective,,new,1
 "nox, noctis, {f.}",night,119,Noun,,night,1
 nunc,now,50,Adverb,,now,1
@@ -413,8 +413,8 @@ nunc,now,50,Adverb,,now,1
 "nympha, nymphae, {f.}",nymph,0,Noun,,nymph,1
 ō,O,0,Interjection,,O,1
 "occidentālis, occidentāle",western,0,Adjective,,western,1
-"octāvus, octāva, octāvum",eighth,0,,,eighth,1
-"Octōber, Octōbris, Octōbre",of October,0,,,of October,1
+"octāvus, octāva, octāvum",eighth,0,Adjective,,eighth,1
+"Octōber, Octōbris, Octōbre",of October,0,Adjective,,of October,1
 "oculus, oculī, {m.}",eye,206,Noun,,eye,1
 "odium, odiī, {n.}","hatred, dislike",522,Noun,,"hatred, dislike",1
 "odor, odōris, {m.}",smell,0,Noun,,smell,1
@@ -435,26 +435,26 @@ pariter,equally,0,Adverb,,equally,1
 "pāx, pācis, {f.}",peace,388,Noun,,peace,1
 "pecūnia, pecūniae, {f.}",money,530,Noun,,money,1
 "Peliās, Peliae, {m.}",Pelias,0,Noun,,Pelias,1
-"Pēlion, Pēliī, {n.}","Pelion, a mountain in Thessaly",0,,,"Pelion, a mountain in Thessaly",1
+"Pēlion, Pēliī, {n.}","Pelion, a mountain in Thessaly",0,Noun,,"Pelion, a mountain in Thessaly",1
 "pellicula, pelliculae, {f.}","film, movie",0,Noun,,"film, movie",1
 "penna, pennae, {f.}",feather,0,Noun,,feather,1
 "perpetuus, perpetua, perpetuum",perpetual,891,Adjective,,perpetual,1
-"Persephonē, Persephonēs, {f.}","Persephone, queen of the underworld",0,,,"Persephone, queen of the underworld",1
-"persevērāns, {(gen.)} persevērantis","persistent, persevering",0,,,"persistent, persevering",1
+"Persephonē, Persephonēs, {f.}","Persephone, queen of the underworld",0,Noun,,"Persephone, queen of the underworld",1
+"persevērāns, {(gen.)} persevērantis","persistent, persevering",0,Adjective,,"persistent, persevering",1
 "persevērō, persevērāre, persevērāvī, persevērātum","to persist, keep on",0,Verb,,"to persist, keep on",1
 "persuāsibilis, persuāsibile",persuasive,0,Adjective,,persuasive,1
 "petō, petere, petīvī / petiī, petītum",to seek,83,Verb,,to seek,1
-"philosophicus, philosophica, philosophicum","philosophical, fond of learning",0,,,"philosophical, fond of learning",1
+"philosophicus, philosophica, philosophicum","philosophical, fond of learning",0,Adjective,,"philosophical, fond of learning",1
 "piger, pigra, pigrum",sluggish,0,Adjective,,sluggish,1
-"pila, pilae, {f.}",ball,0,,,ball,1
+"pila, pilae, {f.}",ball,0,Noun,,ball,1
 "piscis, piscis, {m.}","fish {*Piscēs* — ""Pisces, the Fishes""}",0,Noun,,"fish {*Piscēs* — ""Pisces, the Fishes""}",1
 "placeō, placēre, placuī, placitum",{(with the {{dative}})} to please,287,Verb,,{(with the {{dative}})} to please,1
-"planum, planī, {n.}","flat surface, plane",0,,,"flat surface, plane",1
-"Plēias, Plēiadis, {f.}","a Pleiad {*Plēiadēs* — the Pleiades, the Seven Sisters}",0,,,"a Pleiad {*Plēiadēs* — the Pleiades, the Seven Sisters}",1
+"planum, planī, {n.}","flat surface, plane",0,Noun,,"flat surface, plane",1
+"Plēias, Plēiadis, {f.}","a Pleiad {*Plēiadēs* — the Pleiades, the Seven Sisters}",0,Noun,,"a Pleiad {*Plēiadēs* — the Pleiades, the Seven Sisters}",1
 "plēnus, plēna, plēnum",full,459,Adjective,,full,1
-"Plūtō, Plūtōnis, {m.}","Pluto, god of the underworld",0,,,"Pluto, god of the underworld",1
+"Plūtō, Plūtōnis, {m.}","Pluto, god of the underworld",0,Noun,,"Pluto, god of the underworld",1
 "poēta, poētae, {m.}",poet,913,Noun,,poet,1
-"Pollūx, Pollūcis, {m.}","Pollux, the immortal twin, son of Jupiter",0,,,"Pollux, the immortal twin, son of Jupiter",1
+"Pollūx, Pollūcis, {m.}","Pollux, the immortal twin, son of Jupiter",0,Noun,,"Pollux, the immortal twin, son of Jupiter",1
 "pōnō, pōnere, posuī, positum","to put, to place",102,Verb,,"to put, to place",1
 "popīna, popīnae, {f.}","eating-house, tavern",0,Noun,,"eating-house, tavern",1
 "possum, posse, potuī",to be able,23,Verb,,to be able,1
@@ -471,7 +471,7 @@ prope,near,189,"Adverb, Preposition",,near,1
 "proprius, propria, proprium","one's own, proper",854,Adjective,,"one's own, proper",1
 "puella, puellae, {f.}",girl,233,Noun,,girl,1
 "puer, puerī, {m.}",boy,191,Noun,,boy,1
-"pugil, pugilis, {m.}",boxer,0,,,boxer,1
+"pugil, pugilis, {m.}",boxer,0,Noun,,boxer,1
 "pugnō, pugnāre, pugnāvī, pugnātum",to fight,708,Verb,,to fight,1
 "pulcher, pulchra, pulchrum",beautiful,569,Adjective,,beautiful,1
 "pūniō, pūnīre, pūnīvī, pūnītus",to punish,0,Verb,,to punish,1
@@ -480,7 +480,7 @@ prope,near,189,"Adverb, Preposition",,near,1
 "quālis, quāle",what kind of,263,Adjective,,what kind of,1
 "quālitās, quālitātis, {f.}",quality,0,Noun,,quality,1
 quam,than,29,Conjunction,,than,1
-"quārtus, quārta, quārtum",fourth,0,,,fourth,1
+"quārtus, quārta, quārtum",fourth,0,Adjective,,fourth,1
 quattuor,four,867,Numeral,,four,1
 "quī, quae, quod","who, which; {(as a conjunction, *quod*)} because",3,Adjective,,"who, which ‖ {(as a conjunction, *quod*)} because",1
 quia,because,132,Conjunction,,because,1
@@ -503,7 +503,7 @@ quot,how many,0,Adjective,,how many,1
 "respondeō, respondēre, respondī, respōnsum","to respond, to answer",535,Verb,,"to respond, to answer",1
 "respōnsum, respōnsī, {n.}","answer, reply",0,Noun,,"answer, reply",1
 "rēx, rēgis, {m.}",king,60,Noun,,king,1
-"Rhea, Rheae, {f.}","Rhea, mother of Jupiter",0,,,"Rhea, mother of Jupiter",1
+"Rhea, Rheae, {f.}","Rhea, mother of Jupiter",0,Noun,,"Rhea, mother of Jupiter",1
 "rīdeō, rīdēre, rīsī, rīsum",to laugh,874,Verb,,to laugh,1
 "rīdiculus, rīdicula, rīdiculum","ridiculous, laughable",0,Adjective,,"ridiculous, laughable",1
 "Rōma, Rōmae, {f.}",Rome,0,Noun,,Rome,1
@@ -514,7 +514,7 @@ saepe,often,145,Adverb,,often,1
 "salvē, salvēte",hello,0,Interjection,,hello,1
 "sanguis, sanguinis, {m.}",blood,214,Noun,,blood,1
 "sapiēns, sapientis","wise, clever",453,Adjective,,"wise, clever",1
-"Sāturnus, Sāturnī, {m.}","Saturn, father of Jupiter",0,,,"Saturn, father of Jupiter",1
+"Sāturnus, Sāturnī, {m.}","Saturn, father of Jupiter",0,Noun,,"Saturn, father of Jupiter",1
 "saxum, saxī, {n.}",a rock,306,Noun,,a rock,1
 "scientia, scientiae, {f.}","knowledge, science",971,Noun,,"knowledge, science",1
 "sciō, scīre, scīvī, scītum",to know,172,Verb,,to know,1
@@ -528,25 +528,25 @@ sed,but,20,Conjunction,,but,1
 semper,always,149,Adverb,,always,1
 "senex, senis, {m.}",old man,558,"Noun, Adjective",,old man,1
 "sentiō, sentīre, sēnsī, sēnsum","to feel, to perceive",302,Verb,,"to feel, to perceive",1
-"sēparō, sēparāre, sēparāvī, sēparātum","to separate, part",0,,,"to separate, part",1
+"sēparō, sēparāre, sēparāvī, sēparātum","to separate, part",0,Verb,,"to separate, part",1
 septem,seven,0,Numeral,,seven,1
-"September, Septembris, Septembre",of September,0,,,of September,1
+"September, Septembris, Septembre",of September,0,Adjective,,of September,1
 "sepulcrum, sepulcrī, {n.}",tomb,949,Noun,,tomb,1
 "sequor, sequī, secūtus sum",to follow,108,Verb,,to follow,1
 "serpēns, serpentis, {m./f.}",snake,0,Noun,,snake,1
 "servō, servāre, servāvī, servātum",to save,289,Verb,,to save,1
 "servus, servī, {m.}","enslaved man, slave",496,Noun,,"enslaved man, slave",1
-"sextus, sexta, sextum",sixth,0,,,sixth,1
+"sextus, sexta, sextum",sixth,0,Adjective,,sixth,1
 sī,if,16,Conjunction,,if,1
 "siccus, sicca, siccum",dry,0,Adjective,,dry,1
-"Sicilia, Siciliae, {f.}",Sicily,0,,,Sicily,1
+"Sicilia, Siciliae, {f.}",Sicily,0,Noun,,Sicily,1
 sīcut,"just as, just like",791,Conjunction,,"just as, just like",1
 "signum, signī, {n.}",sign,261,Noun,,sign,1
 "silentium, silentiī, {n.}",silence,0,Noun,,silence,1
 "silva, silvae, {f.}",forest,234,Noun,,forest,1
 "similis, simile",similar,414,Adjective,,similar,1
 sine,without,104,Preposition,,without,1
-"sociābilis, sociābile","sociable, friendly",0,,,"sociable, friendly",1
+"sociābilis, sociābile","sociable, friendly",0,Adjective,,"sociable, friendly",1
 "sōl, sōlis, {m.}",sun,320,Noun,,sun,1
 "sōlus, sōla, sōlum",alone; {(*sōlum*)} only,176,Adjective,,alone ‖ {(*sōlum*)} only,1
 "sonus, sonī, {m.}",sound,0,Noun,,sound,1
@@ -567,7 +567,7 @@ super,above,401,"Preposition, Adverb",,above,1
 "surgō, surgere, surrēxī, surrēctum","to rise, to get up",570,Verb,,"to rise, to get up",1
 "suspīciōsus, suspīciōsa, suspīciōsum",suspicious,0,Adjective,,suspicious,1
 "suus, sua, suum","his own, her own, their own",27,Adjective,,"his own, her own, their own",1
-"symbolus, symbolī, {m.}",symbol,0,,,symbol,1
+"symbolus, symbolī, {m.}",symbol,0,Noun,,symbol,1
 "symphōnia, symphōniae, {f.}",concert,0,Noun,,concert,1
 "tālis, tāle","that kind of, such",203,Adjective,,"that kind of, such",1
 tam,"so, so much, to such a degree",96,Adverb,,"so, so much, to such a degree",1
@@ -596,26 +596,26 @@ tantum,only,216,Adverb,,only,1
 "trēs, tria",three,533,Adjective,,three,1
 "trīstis, trīste",sad,275,Adjective,,sad,1
 "tū, tuī, tibī̆, tē, tē",you,9,Pronoun,,you,1
-"tūtus, tūta, tūtum",safe,365,,,safe,1
+"tūtus, tūta, tūtum",safe,365,Adjective,,safe,1
 "tuus, tua, tuum",your,44,Adjective,,your,1
-"Tyndareus, Tyndareī, {m.}","Tyndareus, king of Sparta, Castor's father",0,,,"Tyndareus, king of Sparta, Castor's father",1
-"Typhōeus, Typhōeī, {m.}","Typhoeus, a monster of fire and snakes",0,,,"Typhoeus, a monster of fire and snakes",1
-valdē,"very, very much",0,,,"very, very much",1
+"Tyndareus, Tyndareī, {m.}","Tyndareus, king of Sparta, Castor's father",0,Noun,,"Tyndareus, king of Sparta, Castor's father",1
+"Typhōeus, Typhōeī, {m.}","Typhoeus, a monster of fire and snakes",0,Noun,,"Typhoeus, a monster of fire and snakes",1
+valdē,"very, very much",0,Adverb,,"very, very much",1
 "varius, varia, varium","various, diverse",631,Adjective,,"various, diverse",1
 ubi,where {(of place)}; when {(of time)},92,Adverb,,where {(of place)} ‖ when {(of time)},1
 ubīque,everywhere,0,Adverb,,everywhere,1
 "vegetābilis, vegetābile","living, growing; (as a noun, n. pl.) plants",0,Adjective,,"living, growing; (as a noun, n. pl.) plants",1
 "vehiculum, vehiculī, {n.}","vehicle, cart",0,Noun,,"vehicle, cart",1
 vel,or {(either one will do)},141,"Conjunction, Adverb",,or {(either one will do)},1
-"vēnātor, vēnātōris, {m.}",hunter,0,,,hunter,1
+"vēnātor, vēnātōris, {m.}",hunter,0,Noun,,hunter,1
 "venēnum, venēnī, {n.}",poison,0,Noun,,poison,1
 "veniō, venīre, vēnī, ventum",to come,63,Verb,,to come,1
-"Venus, Veneris, {f.}","Venus, goddess of love",0,,,"Venus, goddess of love",1
+"Venus, Veneris, {f.}","Venus, goddess of love",0,Noun,,"Venus, goddess of love",1
 "vēr, vēris, {n.}",spring,0,Noun,,spring,1
 "vertō, vertere, vertī, versum",to turn,288,Verb,,to turn,1
 "vērus, vēra, vērum {(adv. vērō)}",true; however,410,Adjective,,true ‖ however,1
 "via, viae, {f.}","road, way",196,Noun,,"road, way",1
-"vīcēsimus, vīcēsima, vīcēsimum",twentieth,0,,,twentieth,1
+"vīcēsimus, vīcēsima, vīcēsimum",twentieth,0,Adjective,,twentieth,1
 "victor, victōris, {m.}",victor,340,"Noun, Adjective",,victor,1
 "videō, vidēre, vīdī, vīsum",to see; {(in the {{passive}})} to seem,31,Verb,,to see ‖ {(in the {{passive}})} to seem,1
 "vīnum, vīnī, {n.}",wine,640,Noun,,wine,1
@@ -626,11 +626,11 @@ vel,or {(either one will do)},141,"Conjunction, Adverb",,or {(either one will do
 "vīs, vīs, {f.}",force,115,Noun,,force,1
 "vīsitō, vīsitāre, vīsitāvī, vīsitātum",to visit,0,Verb,,to visit,1
 "vīvō, vīvere, vīxī, vīctum",to live,156,Verb,,to live,1
-ultimō,"finally, at last",0,,,"finally, at last",1
-"ultimus, ultima, ultimum",last,432,,,last,1
+ultimō,"finally, at last",0,Adverb,,"finally, at last",1
+"ultimus, ultima, ultimum",last,432,Adjective,,last,1
 "umbra, umbrae, {f.}",shadow; ghost,257,Noun,,shadow ‖ ghost,1
 "ūmidus, ūmida, ūmidum","wet, moist",0,Adjective,,"wet, moist",1
-"ūndēvīcēsimus, ūndēvīcēsima, ūndēvīcēsimum",nineteenth,0,,,nineteenth,1
+"ūndēvīcēsimus, ūndēvīcēsima, ūndēvīcēsimum",nineteenth,0,Adjective,,nineteenth,1
 "ūniversālis, ūniversāle",universal,0,Adjective,,universal,1
 "ūniversus, ūniversa, ūniversum","whole, entire {*ūniversum* — ""the universe""}",0,Adjective,,"whole, entire {*ūniversum* — ""the universe""}",1
 "ūnus, ūna, ūnum","one; {(adverb, *ūnā*)} together",53,Adjective,,"one ‖ {(adverb, *ūnā*)} together",1
@@ -646,5 +646,5 @@ ut,as; {(introducing a purpose clause)} to; {(introducing a result clause)} so t
 "uter, utra, utrum",which (of two)?,0,Pronoun,,which (of two)?,1
 "ūtor, ūtī, ūsus sum",{(with the {{ablative}})} to use,330,Verb,,{(with the {{ablative}})} to use,1
 "uxor, uxōris, {f.}",wife,552,Noun,,wife,1
-Zeus,Zeus {the Greek name of Jupiter},0,,,Zeus {the Greek name of Jupiter},1
+Zeus,Zeus {the Greek name of Jupiter},0,Noun,,Zeus {the Greek name of Jupiter},1
 "zōdiacus, zōdiaca, zōdiacum","of the zodiac {*signum zōdiacum* — ""sign of the zodiac""}",0,Adjective,,"of the zodiac {*signum zōdiacum* — ""sign of the zodiac""}",1
