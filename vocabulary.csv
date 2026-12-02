@@ -36,6 +36,7 @@ aliter,otherwise,782,Adverb,,otherwise,1
 "amoenus, amoena, amoenum","pleasant, lovely",0,Adjective,,"pleasant, lovely",1
 "amor, amōris, {m.}",love,116,Noun,,love,1
 an,or {(in a question)},94,Conjunction,,or {(in a question)},1
+"Anglus, Angla, Anglum",English,0,Adjective,,English,1
 "animal, animālis, {n.}",animal,547,Noun,,animal,1
 "animus, animī, {m.}",soul,40,Noun,,soul,1
 "annus, annī, {m.}",year,167,Noun,,year,1
@@ -61,6 +62,7 @@ apud,"at the house of, at, in",205,Preposition,,"at the house of, at, in",1
 "Artemis, Artemidis, {f.}",Artemis {the Greek name of Diana},0,Noun,,Artemis {the Greek name of Diana},1
 "ascendō, ascendere, ascendī, ascēnsum","to climb, go up",990,Verb,,"to climb, go up",1
 "astrologia, astrologiae, {f.}",astrology,0,Noun,,astrology,1
+"astrologus, astrologī, {m.}",astrologer,0,Noun,,astrologer,1
 atque,and also,35,Conjunction,,and also,1
 "audāx, {(gen.)} audācis",bold,876,Adjective,,bold,1
 "audiō, audīre, audīvī, audītum",to hear,165,Verb,,to hear,1
@@ -92,6 +94,7 @@ bene,well,235,Adverb,,well,1
 "capricornus, capricornī, {m.}",Capricorn (the sign),0,Noun,,Capricorn (the sign),1
 "caput, capitis, {n.}",head,124,Noun,,head,1
 "Castor, Castoris, {m.}","Castor, the mortal twin",0,Noun,,"Castor, the mortal twin",1
+"cāsus, cāsūs, {m.}","a fall, falling",344,Noun,,"a fall, falling",1
 "cauda, caudae, {f.}",tail,0,Noun,,tail,1
 "caverna, cavernae, {f.}",cave,0,Noun,,cave,1
 "causa, causae, {f.}",cause,107,Noun,,cause,1
@@ -170,6 +173,7 @@ deinde,"then, next",150,Adverb,,"then, next",1
 "differēns, {(gen.)} differentis",different,0,Adjective,,different,1
 "difficilis, difficile",difficult,861,Adjective,,difficult,1
 "difficultās, difficultātis, {f.}",difficulty,0,Noun,,difficulty,1
+"dīrēctus, dīrēcta, dīrēctum",straight,0,Adjective,,straight,1
 "discipulus, discipulī, {m.}","student, pupil",0,Noun,,"student, pupil",1
 "discō, discere, didicī",to learn,465,Verb,,to learn,1
 "dīves, {(gen.)} dīvitis","rich, wealthy",564,Adjective,,"rich, wealthy",1
@@ -253,6 +257,8 @@ ferē,"(1) about, almost, (2) generally, usually",907,Adverb,,"(1) about, almost
 "Graecus, Graeca, Graecum",Greek,0,Adjective,,Greek,1
 "grātia, grātiae, {f.}","favor, gratitude; thanks",380,Noun,,"favor, gratitude ‖ thanks",1
 "gravis, grave",heavy,140,Adjective,,heavy,1
+"gravitās, gravitātis, {f.}","heaviness, gravity",0,Noun,,"heaviness, gravity",1
+"gravitō, gravitāre, gravitāvī, gravitātum","to be pulled by gravity, gravitate",0,Verb,,"to be pulled by gravity, gravitate",1
 "grex, gregis, {m.}",flock; group {(of people)},0,Noun,,flock ‖ group {(of people)},1
 "gubernō, gubernāre, gubernāvī, gubernātum","to steer, drive",0,Verb,,"to steer, drive",1
 "habeō, habēre, habuī, habitum",to have,39,Verb,,to have,1
@@ -291,10 +297,13 @@ ibi,there,619,Adverb,,there,1
 "immēnsus, immēnsa, immēnsum","huge, immense",0,Adjective,,"huge, immense",1
 "immortālis, immortāle",immortal,0,Adjective,,immortal,1
 "impatiēns, {(gen.)} impatientis",unable to endure; impatient,0,Adjective,,unable to endure ‖ impatient,1
+"implācābilis, implācābile",unforgiving,0,Adjective,,unforgiving,1
+"imprimō, imprimere, impressī, impressum","to press upon, impress",0,Verb,,"to press upon, impress",1
 in,"{(with the {{ablative}})} in, on; {(with the {{accusative}})} into, onto, against, to",5,Preposition,,"{(with the {{ablative}})} in, on ‖ {(with the {{accusative}})} into, onto, against, to",1
 "īnfāns, īnfantis, {m./f.}","baby, infant",0,"Noun, Adjective",,"baby, infant",1
 "īnferī, īnferōrum, {m.}","the underworld {lit. ""those below""}",0,Noun,,"the underworld {lit. ""those below""}",1
 "īnfimus, īnfima, īnfimum",lowest,428,Adjective,,lowest,1
+"iniūria, iniūriae, {f.}","wrong, injury",381,Noun,,"wrong, injury",1
 "īnsānus, īnsāna, īnsānum",mad,0,Adjective,,mad,1
 "īnspectō, īnspectāre, īnspectāvī, īnspectātum","to inspect, examine",0,Verb,,"to inspect, examine",1
 "īnsula, īnsulae, {f.}","island, apartment building",908,Noun,,"island, apartment building",1
@@ -310,6 +319,7 @@ inter,"between, among",64,Preposition,,"between, among",1
 "ipse, ipsa, ipsum","himself, herself, itself",22,"Adjective, Pronoun",,"himself, herself, itself",1
 "īrātus, īrāta, īrātum",angry,809,Adjective,,angry,1
 "is, ea, id",he / she / it; that,13,"Adjective, Pronoun",,he / she / it ‖ that,1
+"Isaacus, Isaacī, {m.}",Isaac,0,Noun,,Isaac,1
 ita,so,120,Adverb,,so,1
 "Ītalia, Ītaliae, {f.}",Italy,0,Noun,,Italy,1
 ita vērō,yes (indeed),120,Adverb,,yes (indeed),1
@@ -326,10 +336,13 @@ iterum,again,758,Adverb,,again,1
 "lapis, lapidis, {m.}",stone,840,Noun,,stone,1
 Latīnē,in Latin,0,Adverb,,in Latin,1
 "Lēda, Lēdae, {f.}","Leda, mother of Castor and Pollux",0,Noun,,"Leda, mother of Castor and Pollux",1
+"legō, legere, lēgī, lēctum",to read,419,Verb,,to read,1
 "lentus, lenta, lentum",slow,0,Adjective,,slow,1
 "leō, leōnis, {m.}",lion; Leo (the sign),0,Noun,,lion; Leo (the sign),1
 "Lernaeus, Lernaea, Lernaeum",of Lerna {the Hydra's lake},0,Adjective,,of Lerna {the Hydra's lake},1
 "levis, leve",light,220,Adjective,,light,1
+"lēx, lēgis, {f.}",law,264,Noun,,law,1
+"liber, librī, {m.}",book,901,Noun,,book,1
 "lībra, lībrae, {f.}",scales; Libra (the sign),0,Noun,,scales; Libra (the sign),1
 "līmes, līmitis, {m.}",path; boundary,0,Noun,,path ‖ boundary,1
 "locus, locī, {m.} {(n. pl.} loca{)}",place,62,Noun,,place,1
@@ -395,6 +408,7 @@ necesse,necessary,773,Adjective,,necessary,1
 "Neptūnus, Neptūnī, {m.}","Neptune, god of the sea",0,Noun,,"Neptune, god of the sea",1
 neque,"and... not; neither... nor... {(when repeated, *neque... neque*)}",19,Conjunction,,"and... not ‖ neither... nor... {(when repeated, *neque... neque*)}",1
 "nesciō, nescīre, nescīvī, nescītum",to not know,525,Verb,,to not know,1
+"Newtōnus, Newtōnī, {m.}",Isaac Newton (1642-1727),0,Noun,,Isaac Newton (1642-1727),1
 nimis,"too, too much",841,Adverb,,"too, too much",1
 nisi,"unless, if not",100,Conjunction,,"unless, if not",1
 noctū,at night,0,Adverb,,at night,1
@@ -408,6 +422,8 @@ nōn,"not, doesn't",6,Adverb,,"not, doesn't",1
 "November, Novembris, Novembre",of November,0,Adjective,,of November,1
 "novus, nova, novum",new,139,Adjective,,new,1
 "nox, noctis, {f.}",night,119,Noun,,night,1
+"nūllus, nūlla, nūllum","no, not any",49,Adjective,,"no, not any",1
+numquam,never,251,Adverb,,never,1
 nunc,now,50,Adverb,,now,1
 "nūntius, nūntiī, {m.}","messenger, message",919,Noun,,"messenger, message",1
 "nympha, nymphae, {f.}",nymph,0,Noun,,nymph,1
@@ -422,6 +438,7 @@ nunc,now,50,Adverb,,now,1
 "Olympus, Olympī, {m.}",Olympus,0,Noun,,Olympus,1
 omnīnō,entirely,0,Adverb,,entirely,1
 "omnis, omne",all,18,Adjective,,all,1
+"orbis, orbis, {m.}","circle, orbit",322,Noun,,"circle, orbit",1
 "Ōrīōn, Ōrīōnis, {m.}",Orion,0,Noun,,Orion,1
 "parēns, parentis, {m./f.}",parent,190,Noun,,parent,1
 pariter,equally,0,Adverb,,equally,1
@@ -442,6 +459,7 @@ pariter,equally,0,Adverb,,equally,1
 "Persephonē, Persephonēs, {f.}","Persephone, queen of the underworld",0,Noun,,"Persephone, queen of the underworld",1
 "persevērāns, {(gen.)} persevērantis","persistent, persevering",0,Adjective,,"persistent, persevering",1
 "persevērō, persevērāre, persevērāvī, persevērātum","to persist, keep on",0,Verb,,"to persist, keep on",1
+"perspicillum, perspicillī, {n.}",telescope,0,Noun,,telescope,1
 "persuāsibilis, persuāsibile",persuasive,0,Adjective,,persuasive,1
 "petō, petere, petīvī / petiī, petītum",to seek,83,Verb,,to seek,1
 "philosophicus, philosophica, philosophicum","philosophical, fond of learning",0,Adjective,,"philosophical, fond of learning",1
@@ -465,9 +483,11 @@ post,"after, behind",164,"Adverb, Preposition",,"after, behind",1
 "praedīlēctus, praedīlēcta, praedīlēctum",favorite,0,Adjective,,favorite,1
 prīmum,first,252,"Adjective, Adverb",,first,1
 "prīmus, prīma, prīmum",first,91,Adjective,,first,1
+"Prīncipia, Prīncipiōrum, {n. pl.}","the Principia {Newton's book, 1687}",0,Noun,,"the Principia {Newton's book, 1687}",1
 "prior, prius",earlier,526,Adjective,,earlier,1
 "prōdūcō, prōdūcere, prōdūxī, prōductum","to bring forth, produce",0,Verb,,"to bring forth, produce",1
 prope,near,189,"Adverb, Preposition",,near,1
+"prōpositiō, prōpositiōnis, {f.}","proposition, theorem",0,Noun,,"proposition, theorem",1
 "proprius, propria, proprium","one's own, proper",854,Adjective,,"one's own, proper",1
 "puella, puellae, {f.}",girl,233,Noun,,girl,1
 "puer, puerī, {m.}",boy,191,Noun,,boy,1
@@ -481,6 +501,7 @@ prope,near,189,"Adverb, Preposition",,near,1
 "quālitās, quālitātis, {f.}",quality,0,Noun,,quality,1
 quam,than,29,Conjunction,,than,1
 "quārtus, quārta, quārtum",fourth,0,Adjective,,fourth,1
+quātenus,to the extent that,0,Adverb,,to the extent that,1
 quattuor,four,867,Numeral,,four,1
 "quī, quae, quod","who, which; {(as a conjunction, *quod*)} because",3,Adjective,,"who, which ‖ {(as a conjunction, *quod*)} because",1
 quia,because,132,Conjunction,,because,1
@@ -493,6 +514,8 @@ quīnque,five,0,Numeral,,five,1
 quoque,also,76,Adverb,,also,1
 quot,how many,0,Adjective,,how many,1
 "rapidus, rapida, rapidum",swift,0,Adjective,,swift,1
+"rēctilīneus, rēctilīnea, rēctilīneum",in a straight line,0,Adjective,,in a straight line,1
+"rēctus, rēcta, rēctum",straight,823,Adjective,,straight,1
 "rēgīna, rēgīnae, {f.}",queen,0,Noun,,queen,1
 "rēgnum, rēgnī, {n.}",kingdom,121,Noun,,kingdom,1
 "remaneō, remanēre, remānsī, remānsum",to stay behind,0,Verb,,to stay behind,1
@@ -502,6 +525,8 @@ quot,how many,0,Adjective,,how many,1
 "resideō, residēre, resēdī, —","to sit, be seated; to stay in place",0,Verb,,"to sit, be seated; to stay in place",1
 "respondeō, respondēre, respondī, respōnsum","to respond, to answer",535,Verb,,"to respond, to answer",1
 "respōnsum, respōnsī, {n.}","answer, reply",0,Noun,,"answer, reply",1
+"retineō, retinēre, retinuī, retentum","to hold back, keep",647,Verb,,"to hold back, keep",1
+"retrahō, retrahere, retrāxī, retractum",to pull back,0,Verb,,to pull back,1
 "rēx, rēgis, {m.}",king,60,Noun,,king,1
 "Rhea, Rheae, {f.}","Rhea, mother of Jupiter",0,Noun,,"Rhea, mother of Jupiter",1
 "rīdeō, rīdēre, rīsī, rīsum",to laugh,874,Verb,,to laugh,1
@@ -509,6 +534,7 @@ quot,how many,0,Adjective,,how many,1
 "Rōma, Rōmae, {f.}",Rome,0,Noun,,Rome,1
 rūrsus,"back, again",440,Adverb,,"back, again",1
 saepe,often,145,Adverb,,often,1
+"sagāx, {(gen.)} sagācis","keen, perceptive",0,Adjective,,"keen, perceptive",1
 "sagitta, sagittae, {f.}",arrow,0,Noun,,arrow,1
 "sagittārius, sagittāriī, {m.}",archer; Sagittarius (the sign),0,Noun,,archer; Sagittarius (the sign),1
 "salvē, salvēte",hello,0,Interjection,,hello,1
@@ -521,6 +547,7 @@ saepe,often,145,Adverb,,often,1
 "scorpiō, scorpiōnis, {m.}",scorpion; Scorpio (the sign),0,Noun,,scorpion; Scorpio (the sign),1
 "scrībō, scrībere, scrīpsī, scrīptum",to write,568,Verb,,to write,1
 "scūtum, scūtī, {n.}",shield,0,Noun,,shield,1
+"sēcrētum, sēcrētī, {n.}",secret,0,Noun,,secret,1
 "sēcrētus, sēcrēta, sēcrētum","secret, hidden",0,Adjective,,"secret, hidden",1
 "secundus, secunda, secundum",second,836,Adjective,,second,1
 sed,but,20,Conjunction,,but,1
@@ -551,8 +578,10 @@ sine,without,104,Preposition,,without,1
 "sōlus, sōla, sōlum",alone; {(*sōlum*)} only,176,Adjective,,alone ‖ {(*sōlum*)} only,1
 "sonus, sonī, {m.}",sound,0,Noun,,sound,1
 "soror, sorōris, {f.}",sister,497,Noun,,sister,1
+"spatium, spatiī, {n.}",space,426,Noun,,space,1
 "spectāculum, spectāculī, {n.}","show, spectacle",0,Noun,,"show, spectacle",1
 "spectō, spectāre, spectāvī, spectātum",to look at,473,Verb,,to look at,1
+"status, statūs, {m.}","state, condition",0,Noun,,"state, condition",1
 "stomachus, stomachī, {m.}",stomach,0,Noun,,stomach,1
 "studeō, studēre, studuī","to study, be eager (for)",989,Verb,,"to study, be eager (for)",1
 "stultus, stulta, stultum",foolish,0,Adjective,,foolish,1
@@ -573,6 +602,7 @@ super,above,401,"Preposition, Adverb",,above,1
 tam,"so, so much, to such a degree",96,Adverb,,"so, so much, to such a degree",1
 tamen,"nevertheless, however",58,Adverb,,"nevertheless, however",1
 tandem,finally,427,Adverb,,finally,1
+"tangō, tangere, tetigī, tāctum",to touch,534,Verb,,to touch,1
 tantum,only,216,Adverb,,only,1
 "tardus, tarda, tardum",slow,738,Adjective,,slow,1
 "taurus, taurī, {m.}",bull; Taurus (the sign),0,Noun,,bull; Taurus (the sign),1
@@ -591,7 +621,9 @@ tantum,only,216,Adverb,,only,1
 "timidus, timida, timidum",fearful,0,Adjective,,fearful,1
 "tintinnābulum, tintinnābulī, {n.}",bell,0,Noun,,bell,1
 "tollō, tollere, sustulī, sublātum","to lift; to take away, remove",293,Verb,,"to lift ‖ to take away, remove",1
+"tormentum, tormentī, {n.}",cannon,0,Noun,,cannon,1
 "tōtus, tōta, tōtum",whole,78,Adjective,,whole,1
+"trahō, trahere, trāxī, tractum","to pull, drag",213,Verb,,"to pull, drag",1
 "trānsferō, trānsferre, trānstulī, trānslātum",to carry across,0,Verb,,to carry across,1
 "trēs, tria",three,533,Adjective,,three,1
 "trīstis, trīste",sad,275,Adjective,,sad,1
@@ -605,6 +637,7 @@ valdē,"very, very much",0,Adverb,,"very, very much",1
 ubi,where {(of place)}; when {(of time)},92,Adverb,,where {(of place)} ‖ when {(of time)},1
 ubīque,everywhere,0,Adverb,,everywhere,1
 "vegetābilis, vegetābile","living, growing; (as a noun, n. pl.) plants",0,Adjective,,"living, growing; (as a noun, n. pl.) plants",1
+"vehemēns, {(gen.)} vehementis","intense, passionate",0,Adjective,,"intense, passionate",1
 "vehiculum, vehiculī, {n.}","vehicle, cart",0,Noun,,"vehicle, cart",1
 vel,or {(either one will do)},141,"Conjunction, Adverb",,or {(either one will do)},1
 "vēnātor, vēnātōris, {m.}",hunter,0,Noun,,hunter,1
@@ -631,6 +664,7 @@ ultimō,"finally, at last",0,Adverb,,"finally, at last",1
 "umbra, umbrae, {f.}",shadow; ghost,257,Noun,,shadow ‖ ghost,1
 "ūmidus, ūmida, ūmidum","wet, moist",0,Adjective,,"wet, moist",1
 "ūndēvīcēsimus, ūndēvīcēsima, ūndēvīcēsimum",nineteenth,0,Adjective,,nineteenth,1
+ūniformiter,"steadily, uniformly",0,Adverb,,"steadily, uniformly",1
 "ūniversālis, ūniversāle",universal,0,Adjective,,universal,1
 "ūniversus, ūniversa, ūniversum","whole, entire {*ūniversum* — ""the universe""}",0,Adjective,,"whole, entire {*ūniversum* — ""the universe""}",1
 "ūnus, ūna, ūnum","one; {(adverb, *ūnā*)} together",53,Adjective,,"one ‖ {(adverb, *ūnā*)} together",1

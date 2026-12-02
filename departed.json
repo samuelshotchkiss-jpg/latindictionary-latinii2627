@@ -1,0 +1,111 @@
+{
+ "format": "latin-vocab-departures",
+ "version": 1,
+ "corpus": "latin-ii",
+ "ceiling": 100,
+ "on_list": 100,
+ "trials": [
+  {
+   "trial": 6,
+   "title": "Scorpio 28–35; Luna 1–40; Newton. 1–31",
+   "words": [
+    {
+     "headword": "amīcus, amīca, amīcum",
+     "latin": "amīcus, amīca, amīcum",
+     "english": "friend",
+     "back": null
+    },
+    {
+     "headword": "ante",
+     "latin": "ante",
+     "english": "before",
+     "back": null
+    },
+    {
+     "headword": "cum",
+     "latin": "cum",
+     "english": "with",
+     "back": null
+    },
+    {
+     "headword": "cum (quum)",
+     "latin": "cum (quum)",
+     "english": "when",
+     "back": null
+    },
+    {
+     "headword": "etiam",
+     "latin": "etiam",
+     "english": "also, even",
+     "back": null
+    },
+    {
+     "headword": "fīnis, fīnis, {m.}",
+     "latin": "fīnis, fīnis, m.",
+     "english": "end",
+     "back": null
+    },
+    {
+     "headword": "gerō, gerere, gessī, gestum",
+     "latin": "gerō, gerere, gessī, gestum",
+     "english": "to carry ‖ also: to wear (of armour, galeās)",
+     "back": null
+    },
+    {
+     "headword": "iter, itineris, {n.}",
+     "latin": "iter, itineris, n.",
+     "english": "journey, trip",
+     "back": null
+    },
+    {
+     "headword": "longus, longa, longum",
+     "latin": "longus, longa, longum",
+     "english": "long",
+     "back": null
+    },
+    {
+     "headword": "mōns, montis, {m.}",
+     "latin": "mōns, montis, m.",
+     "english": "mountain",
+     "back": null
+    },
+    {
+     "headword": "novus, nova, novum",
+     "latin": "novus, nova, novum",
+     "english": "new",
+     "back": null
+    },
+    {
+     "headword": "pars, partis, {f.}",
+     "latin": "pars, partis, f.",
+     "english": "part",
+     "back": null
+    },
+    {
+     "headword": "post",
+     "latin": "post",
+     "english": "after, behind",
+     "back": null
+    },
+    {
+     "headword": "prīmus, prīma, prīmum",
+     "latin": "prīmus, prīma, prīmum",
+     "english": "first",
+     "back": null
+    },
+    {
+     "headword": "sī",
+     "latin": "sī",
+     "english": "if",
+     "back": null
+    },
+    {
+     "headword": "suus, sua, suum",
+     "latin": "suus, sua, suum",
+     "english": "his own, her own, their own",
+     "back": null
+    }
+   ]
+  }
+ ]
+}
